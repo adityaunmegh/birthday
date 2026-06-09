@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy 20st Birthday Krishna! 🎉</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="main.css">
+</head>
+<body>
+
+    <!-- Start Overlay -->
+    <div class="start-overlay" id="startOverlay">
+        <h2>🎵 Ready to Celebrate?</h2>
+        <p>Click below to start the birthday experience with music</p>
+        <button class="start-btn" onclick="startExperience()">✨ Open Your Gift ✨</button>
+    </div>
+
+    <!-- Audio Element -->
+    <audio id="bgMusic" loop>
+        <source src="ncs.mp3" type="audio/mpeg">
+        <!-- <source src="ncs.ogg" type="audio/ogg"> -->
+        Your browser does not support the audio element.
+    </audio>
+
+    <!-- Music Player Widget -->
+    <div class="music-player paused" id="musicPlayer">
+        <div class="music-icon paused" id="playBtn" onclick="toggleMusic()">
+            <span id="playIcon">▶</span>
+        </div>
+        
+        <div class="music-info">
+            <h4>Birthday Vibes</h4>
+            <p>For Krishna 🎂</p>
+            
+            <div class="visualizer" id="visualizer">
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+            </div>
+            
+            <div class="progress-bar" onclick="seekMusic(event)">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+        </div>
+        
+        <div class="music-controls">
+            <button class="control-btn" onclick="toggleMute()" title="Mute/Unmute">
+                <span id="muteIcon">🔊</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- Particles Background -->
+    <div class="particles" id="particles"></div>
+
+    <!-- Confetti Canvas -->
+    <canvas id="confetti-canvas"></canvas>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" id="cursor-dot"></div>
+    <div class="cursor-outline" id="cursor-outline"></div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="float-img-1">
+            <img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=400&h=500&fit=crop" alt="Memory 1">
+        </div>
+
+        <div class="float-img-2">
+            <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?w=400&h=500&fit=crop" alt="Memory 2">
+        </div>
+
+        <div class="hero-badge">🎉 20st Birthday Celebration</div>
+        <h1>Happy Birthday</h1>
+        <div class="age">20</div>
+        <h1 style="font-size: clamp(2rem, 5vw, 3.5rem); margin-top: 0.5rem;">Krishna</h1>
+        <p class="subtitle">To my amazing brother — my partner in crime, in GTA, and on the cricket field 🎮🏏</p>
+        
+        <div class="scroll-indicator" onclick="scrollToContent()">
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Poem Section -->
+    <section class="section" id="content">
+        <div class="glass-card poem-section">
+            <h2>✨ For You, My Brother ✨</h2>
+            <div class="poem" id="poem">
+                <p class="poem-line">Twenty-one years of laughter and light,</p>
+                <p class="poem-line">Of brotherhood strong and bonds held tight.</p>
+                <p class="poem-line">From cricket fields under the blazing sun,</p>
+                <p class="poem-line">To GTA heists where we fought as one.</p>
+                <br>
+                <p class="poem-line">You're my player two, my teammate, my friend,</p>
+                <p class="poem-line">A bond like ours, it knows no end.</p>
+                <p class="poem-line">Through every mission, every match we play,</p>
+                <p class="poem-line">You make the ordinary feel like a holiday.</p>
+                <br>
+                <p class="poem-line">Now you turn twenty-one, a man full grown,</p>
+                <p class="poem-line">With a heart of gold that's brightly shown.</p>
+                <p class="poem-line">May your year be epic, your dreams take flight,</p>
+                <p class="poem-line">Happy Birthday, Krishna — my brother, my light! 💙</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Memories Section -->
+    <section class="section">
+        <div class="glass-card">
+            <h2 style="text-align: center; font-family: 'Playfair Display', serif; font-size: 2.5rem; color: var(--cyan-dark); margin-bottom: 1rem;">Our Legendary Adventures</h2>
+            <p style="text-align: center; color: var(--cyan-deep); margin-bottom: 2rem;">Some things are just better when we do them together</p>
+            
+            <div class="memories-grid">
+                <div class="memory-card">
+                    <span class="memory-icon">🎮</span>
+                    <h3>GTA V Sessions</h3>
+                    <p>From chaotic heists to cruising through Los Santos in style — every session is legendary when you're my crew member. No one else I'd rather cause virtual mayhem with!</p>
+                </div>
+                
+                <div class="memory-card">
+                    <span class="memory-icon">🏏</span>
+                    <h3>Cricket Days</h3>
+                    <p>Sweaty afternoons, friendly rivalries, and that perfect cover drive you play. Win or lose, every match is unforgettable because we play as a team.</p>
+                </div>
+                
+                <div class="memory-card">
+                    <span class="memory-icon">🎂</span>
+                    <h3>Brotherhood</h3>
+                    <p>More than just games and sports — you're the brother who makes every moment better. Here's to many more years of epic memories together!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== INFINITE PHOTO SLIDER ===== -->
+    <section class="slider-section">
+        <div class="slider-header">
+            <h2>📸 Memories in Motion</h2>
+            <p>A glimpse into 20 years of amazing moments — hover to pause</p>
+        </div>
+        
+        <div class="slider-container">
+            <div class="slider-track" id="sliderTrack">
+                <!-- 10 Slides (First Set) -->
+                <div class="slide">
+                    <img src="img/1.jpeg" alt="Photo 1">
+                    <div class="slide-overlay">
+                    </div>
+                </div>
+                <div class="slide">
+                    <img src="img/2.png" alt="Photo 1">
+                    <div class="slide-overlay">
+                       
+                    </div>
+                </div>
+                <div class="slide">
+                    <img src="img/3.jpg" alt="Photo 1">
+                    <div class="slide-overlay">
+                        
+                    </div>
+                </div>
+                <div class="slide">
+                    <img src="img/4.jpeg" alt="Photo 1">
+                    <div class="slide-overlay">
+                        
+                    </div>
+                </div>
+                <div class="slide">
+                    <img src="img/5.jpeg" alt="Photo 1">
+                    <div class="slide-overlay">
+                    </div>
+                </div>
+                <div class="slide">
+                    <img src="img/6.jpeg" alt="Photo 1">
+                    <div class="slide-overlay">
+                      
+                    </div>
+                </div>
+                <div class="slide">
+                  <img src="img/7.png" alt="Photo 1">
+
+                    <div class="slide-overlay">
+                     
+                    </div>
+                </div>
+                <div class="slide">
+                    <img src="img/8.jpeg" alt="Photo 1">
+                    <div class="slide-overlay">
+                        
+                    </div>
+                </div>
+                <div class="slide">
+                    <img src="img/9.jpeg" alt="Photo 1">
+                    <div class="slide-overlay">
+                    </div>
+                </div>
+                <div class="slide">
+                    <img src="img/10.jpeg" alt="Photo 1">
+                    <div class="slide-overlay">
+                    </div>
+                </div>
+
+                <!-- 10 Slides (Duplicate for Infinite Loop) -->
+                <div class="slide">
+                    <img src="img/1.jpeg" alt="Photo 1">
+                    <div class="slide-overlay">
+                    </div>
+                </div>
+                <div class="slide">
+                    <img src="img/2.png" alt="Photo 1">
+                    <div class="slide-overlay">
+                    </div>
+                </div>
+                <div class="slide">
+                    <img src="img/3.jpg" alt="Photo 1">
+                    <div class="slide-overlay">
+                    </div>
+                </div>
+                <div class="slide">
+                    <img src="img/4.jpeg" alt="Photo 1">
+                    <div class="slide-overlay">
+                    </div>
+                </div>
+                <div class="slide">
+                    <img src="img/5.jpeg" alt="Photo 1">
+                    <div class="slide-overlay">
+                    </div>
+                </div>
+                <div class="slide">
+                    <img src="img/6.jpeg" alt="Photo 1">
+                    <div class="slide-overlay">
+                    </div>
+                </div>
+                <div class="slide">
+                    <img src="img/7.png" alt="Photo 1">
+                    <div class="slide-overlay">
+                    </div>
+                </div>
+                <div class="slide">
+                    <img src="img/8.jpeg" alt="Photo 1">
+                    <div class="slide-overlay">
+                        
+                    </div>
+                </div>
+                <div class="slide">
+                    <img src="img/9.jpeg" alt="Photo 1">
+                    <div class="slide-overlay">
+                    </div>
+                </div>
+                <div class="slide">
+                    <img src="img/10.jpeg" alt="Photo 1">
+                    <div class="slide-overlay">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Image Gallery Section -->
+    <section class="section gallery-section">
+        <h2>Captured Moments</h2>
+        <p style="color: var(--cyan-deep); margin-top: 0.5rem;">Replace these with your favorite photos of Krishna!</p>
+        
+        <div class="gallery-grid">
+            <div class="gallery-img-3" id="gallery3">
+                <img src="img/2.jpg" alt="Gallery 3">
+             
+            </div>
+            
+            <div class="gallery-img-4" id="gallery4">
+                <img src="img/2.png" alt="Gallery 4">
+               
+            </div>
+        </div>
+    </section>
+
+    <!-- Final Message -->
+    <section class="final-message">
+        <h2 class="heartbeat">🎂 Happy 20st, Bro! 🎂</h2>
+        <p>This is your year. Go conquer the world — but don't forget to save me a seat in the getaway car for our next GTA heist, and a spot on the cricket team! Love you, Krishna.</p>
+        <br>
+        <a href="#" class="glow-btn" onclick="launchConfetti(); return false;">🎉 Celebrate Again!</a>
+    </section>
+
+    <script src="app.js"></script>
+</body>
+</html>
